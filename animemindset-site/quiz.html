@@ -120,20 +120,6 @@ a.btn-primary{display:block;text-align:center;text-decoration:none}
 .nl-head{font-family:'Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;color:var(--blue);text-transform:uppercase;margin-bottom:9px}
 .nl-box p.nl-copy{font-size:15px;color:var(--w80);line-height:1.6;margin-bottom:16px}
 .substack-frame{width:100%;border-radius:8px;background:#fff;display:block}
-.discord-box{background:var(--navy-light);border:1px solid var(--blue);border-radius:13px;overflow:hidden;margin-bottom:22px}
-.discord-head{background:var(--blue);padding:16px 18px}
-.discord-head p{font-family:'Inter',sans-serif;font-size:15px;font-weight:700;letter-spacing:.02em;color:#0B0B0F;text-transform:uppercase}
-.discord-head small{font-family:'Inter',sans-serif;font-size:13px;color:rgba(11,11,15,.75);font-weight:600;display:block;margin-top:3px}
-.discord-body{padding:18px}
-.discord-pitch{font-size:15px;color:var(--w80);line-height:1.6;margin-bottom:18px}
-.discord-features{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
-.feat-card{background:var(--navy-mid);border:.5px solid var(--border);border-radius:9px;padding:14px 12px}
-.feat-icon{font-size:22px;display:block;margin-bottom:7px}
-.feat-title{font-family:'Inter',sans-serif;font-size:14px;font-weight:700;color:#fff;letter-spacing:.02em;margin-bottom:5px}
-.feat-desc{font-size:12.5px;color:var(--w50);line-height:1.5}
-.discord-check{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;background:var(--navy-mid);border:.5px solid var(--border-hi);border-radius:9px}
-.discord-check input[type=checkbox]{width:20px;height:20px;flex-shrink:0;margin-top:1px;accent-color:var(--blue);cursor:pointer}
-.discord-check label{font-size:15px;color:var(--w80);line-height:1.5;cursor:pointer}
 .endgame-note{text-align:center;font-size:13.5px;color:var(--w50);line-height:1.65;margin:24px 0 8px;padding:0 4px}
 .endgame-note strong{color:var(--w80)}
 .privacy-note{font-size:12.5px;color:var(--w50);line-height:1.5;margin-top:16px;text-align:center}
@@ -185,9 +171,6 @@ canvas.share-card{width:100%;max-width:320px;border-radius:14px;border:.5px soli
   .shadow-box{padding:22px;margin-bottom:20px}
   .cta-box{padding:28px 24px;margin-bottom:20px}
   .nl-box{padding:22px;margin-bottom:20px}
-  .discord-box{margin-bottom:24px}
-  .discord-body{padding:22px}
-  .discord-head{padding:18px 22px}
   .endgame-note{margin:30px 0 10px}
   .fg{margin-bottom:22px}
   .check-group{margin-bottom:28px}
@@ -212,10 +195,7 @@ canvas.share-card{width:100%;max-width:320px;border-radius:14px;border:.5px soli
   .shadow-int{font-size:16.5px}
   .cta-pitch{font-size:17px}
   .nl-box p.nl-copy{font-size:16.5px}
-  .discord-pitch{font-size:16.5px}
-  .feat-title{font-size:15px}
-  .feat-desc{font-size:13px}
-  .check-row label,.discord-check label{font-size:16.5px}
+  .check-row label{font-size:16.5px}
 }
 /* The Anime Mindset wordmark: longer than the old one, so it scales with the screen; links home */
 .hero h1.site-mark{font-size:clamp(20px,6.4vw,36px);white-space:nowrap}
@@ -283,10 +263,6 @@ canvas.share-card{width:100%;max-width:320px;border-radius:14px;border:.5px soli
     <div class="fg">
       <label for="ph">Phone <span style="opacity:.5;text-transform:none;letter-spacing:0;font-size:10px">(optional)</span></label>
       <input type="tel" id="ph" placeholder="+1 (555) 000-0000"/>
-    </div>
-    <div class="fg">
-      <label for="du">Discord username <span style="opacity:.5;text-transform:none;letter-spacing:0;font-size:10px">(optional)</span></label>
-      <input type="text" id="du" placeholder="yourname#0000"/>
     </div>
     <div class="check-group" style="margin-bottom:24px">
       <div class="check-row">
@@ -636,8 +612,6 @@ function gateSubmit(){
   LEAD.email=em;
   const ph=document.getElementById('ph').value.trim();
   if(ph)LEAD.phone=ph;
-  const du=document.getElementById('du').value.trim();
-  if(du)LEAD.discord_username=du;
   supaInsert(Object.assign({stage:'lead'},LEAD));
   startQuiz();
 }
