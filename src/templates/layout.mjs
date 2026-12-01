@@ -133,7 +133,7 @@ ${chrome ? `
       <div class="footer-col">
         <h4>Contact</h4>
         <ul>
-          <li><a href="mailto:${site.email}">${site.email}</a></li>
+          <li><a href="mailto:contact@joinkaminari.com">contact@joinkaminari.com</a></li>
         </ul>
         <div class="socials">
           <a href="${links.linkedin}" target="_blank" rel="noopener">LinkedIn</a>
