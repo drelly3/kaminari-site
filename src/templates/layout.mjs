@@ -138,7 +138,6 @@ ${chrome ? `
         <div class="socials">
           <a href="${links.linkedin}" target="_blank" rel="noopener">LinkedIn</a>
           <a href="${links.substack}" target="_blank" rel="noopener">Substack</a>
-          ${discordLink('Discord')}
         </div>
       </div>
     </div>
