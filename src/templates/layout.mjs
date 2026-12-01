@@ -120,9 +120,6 @@ ${chrome ? `
           <li><a href="/about">About</a></li>
           <li><a href="/blog">Blog</a></li>
           <li><a href="/newsletter">Newsletter</a></li>
-          <li><a href="https://animemindset.com/">Anime Mindset</a></li>
-          <li><a href="/anime-art-academy">Learn to Draw Anime</a></li>
-          <li>${discordLink('Discord')}</li>
         </ul>
       </div>
       <div class="footer-col">
@@ -136,7 +133,7 @@ ${chrome ? `
       <div class="footer-col">
         <h4>Contact</h4>
         <ul>
-          <li><a href="mailto:${site.email}">${site.email}</a></li>
+          <li><a href="mailto:contact@joinkaminari.com">contact@joinkaminari.com</a></li>
         </ul>
         <div class="socials">
           <a href="${links.linkedin}" target="_blank" rel="noopener">LinkedIn</a>
