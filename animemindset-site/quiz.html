@@ -306,7 +306,7 @@ canvas.share-card{width:100%;max-width:320px;border-radius:14px;border:.5px soli
     <button class="nl-modal-close" onclick="closeNlModal()" aria-label="Close">✕</button>
     <p class="nl-modal-head">⚡ Join the newsletter</p>
     <p class="nl-modal-sub">Every Wednesday: anime characters broken down to their mindset, their arc, their lesson.</p>
-    <iframe src="https://joinkaminari.substack.com/embed" width="480" height="320" style="border:1px solid #EEE;background:white" frameborder="0" scrolling="no" title="Subscribe to Kaminari"></iframe>
+    <iframe src="https://joinkaminari.substack.com/embed" width="480" height="320" style="border:1px solid #EEE;background:white" frameborder="0" scrolling="no" title="Subscribe to the Anime Mindset newsletter"></iframe>
   </div>
 </div>
 
@@ -430,14 +430,6 @@ const Q=[
 const LETTERS=["A","B","C","D","E","F"];
 const NQ=Q.length;
 
-const DISCORD_FEATURES=[
-  {icon:"⚡",title:"Study Hall",desc:"1-hour deep focus sessions. Check in, finish strong. Accountability in real time."},
-  {icon:"🎯",title:"Goal Polls",desc:"Every week the community picks a goal to chase together. One focus. Full momentum."},
-  {icon:"👁",title:"Watch Parties",desc:"Scheduled group watches with live reaction chat. Anime with people who get it."},
-  {icon:"📖",title:"Book Club",desc:"Manga, light novels, self-development reads. Level up your mind with the crew."},
-  {icon:"📺",title:"What Are You Watching?",desc:"Share your current watch, get recs. Your next obsession is one message away."},
-  {icon:"📰",title:"Newsletter First Looks",desc:"Early access to Kaminari drops. Discord members always see it first."}
-];
 
 /* The canonical 12 — index order matters (matches weights above). */
 const A=[
@@ -453,7 +445,7 @@ const A=[
       {name:"Itachi Uchiha",series:"Naruto Shippuden",desc:"Carried the weight of an entire village in silence. Never sought praise, never explained himself. His results — and his sacrifice — spoke volumes long after he was gone."},
       {name:"Levi Ackerman",series:"Attack on Titan",desc:"No speeches, no privilege, no backstory of ease. Just relentless, quiet excellence — the most dangerous soldier alive because he never stopped sharpening when no one was watching."}
     ],
-    nl:"Every Wednesday, Kaminari breaks down characters to their mindset, their arc, their lesson. No filler — just the jolt that keeps you sharp."
+    nl:"Every Wednesday, Anime Mindset breaks down characters to their mindset, their arc, their lesson. No filler — just the jolt that keeps you sharp."
   },
   { /* 1 */
     emoji:"🧠",name:"The Strategist",root:"Magician",
@@ -467,7 +459,7 @@ const A=[
       {name:"Shikamaru Nara",series:"Naruto Shippuden",desc:"Never the strongest in the room — always the most dangerous. While others trained harder, he studied patterns and won battles before they started."},
       {name:"L",series:"Death Note",desc:"Relentlessly calculated, ten moves ahead at all times. A reminder, too: brilliance without values is its own trap — strategy must serve something worth building."}
     ],
-    nl:"Kaminari is built for people who want smarter execution, not just harder work. Every Wednesday we break down the frameworks and mental models behind real results."
+    nl:"Anime Mindset is built for people who want smarter execution, not just harder work. Every Wednesday we break down the frameworks and mental models behind real results."
   },
   { /* 2 */
     emoji:"🔥",name:"The Relentless",root:"Hero",
@@ -481,7 +473,7 @@ const A=[
       {name:"Guts",series:"Berserk",desc:"Born into nothing, fought against fate itself. Guts doesn't grind because it's fun — he grinds because stopping means death. A contract you make when the stakes are real."},
       {name:"Eren Yeager",series:"Attack on Titan (early arc)",desc:"Raw, relentless, willing to bleed for what he wanted. Before the ideology — just pure, uncompromising refusal to quit no matter the cost."}
     ],
-    nl:"Kaminari was built for seasons like yours. Every Wednesday — real stories from characters who chose intensity when it would've been easy to stop."
+    nl:"Anime Mindset was built for seasons like yours. Every Wednesday — real stories from characters who chose intensity when it would've been easy to stop."
   },
   { /* 3 */
     emoji:"⚡",name:"The Prodigy",root:"Explorer",
@@ -495,7 +487,7 @@ const A=[
       {name:"Rock Lee",series:"Naruto",desc:"No talent for ninjutsu, no shortcuts — just a decision that mastery was worth any price, and the obsessive work to prove it. Outworked everyone until talent became irrelevant."},
       {name:"Izuku Midoriya",series:"My Hero Academia",desc:"Born without power in a world built on it. Responded with obsessive study, documentation, and a refusal to accept his ceiling as permanent."}
     ],
-    nl:"Every Wednesday, Kaminari breaks down characters who refused to stay at their level — what they studied, how they adapted, what going all-in actually looked like."
+    nl:"Every Wednesday, Anime Mindset breaks down characters who refused to stay at their level — what they studied, how they adapted, what going all-in actually looked like."
   },
   { /* 4 */
     emoji:"🌊",name:"The Reborn",root:"Outlaw / Rebel",
@@ -509,7 +501,7 @@ const A=[
       {name:"Zuko",series:"Avatar: The Last Airbender",desc:"The greatest redemption arc in animation. Every reason to stay bitter and defined by his worst moments — and he chose, slowly and painfully, to become someone entirely different."},
       {name:"Vegeta",series:"Dragon Ball Z",desc:"Pride reforged into purpose. Spent his arc shedding the version of himself he started as, proving the past is a launchpad, not a sentence."}
     ],
-    nl:"Kaminari was made for people in the middle of their arc. Every Wednesday we break down what transformation actually cost — and what it built."
+    nl:"Anime Mindset was made for people in the middle of their arc. Every Wednesday we break down what transformation actually cost — and what it built."
   },
   { /* 5 */
     emoji:"🕯️",name:"The Beacon",root:"Caregiver",
@@ -523,7 +515,7 @@ const A=[
       {name:"Whitebeard",series:"One Piece",desc:"The most powerful man in the world — and he used every ounce of it to protect others. His identity was built on loyalty and legacy, never dominance."},
       {name:"All Might",series:"My Hero Academia",desc:"Chose, at every point, to be a symbol — not for glory but because people needed something to believe in. His growth and everyone else's were never separate."}
     ],
-    nl:"Kaminari is built for people who think about impact and legacy. Every Wednesday — characters who chose to lift as they climbed, and what we learn from how."
+    nl:"Anime Mindset is built for people who think about impact and legacy. Every Wednesday — characters who chose to lift as they climbed, and what we learn from how."
   },
   { /* 6 */
     emoji:"🎯",name:"The Social Commander",root:"Ruler",
@@ -537,7 +529,7 @@ const A=[
       {name:"Erwin Smith",series:"Attack on Titan",desc:"Led people into hell and made them believe it mattered. Carried the weight of every life he spent, and never let the room see him waver."},
       {name:"Lelouch vi Britannia",series:"Code Geass",desc:"Bent the world through sheer will, vision, and presence. Proof that command is a kind of power — and a kind of burden."}
     ],
-    nl:"Kaminari is for people who set the standard. Every Wednesday — the leaders, tacticians, and figureheads of anime, broken down to how they actually led."
+    nl:"Anime Mindset is for people who set the standard. Every Wednesday — the leaders, tacticians, and figureheads of anime, broken down to how they actually led."
   },
   { /* 7 */
     emoji:"🔮",name:"The Visionary",root:"Creator",
@@ -551,7 +543,7 @@ const A=[
       {name:"Senku Ishigami",series:"Dr. Stone",desc:"Rebuilt all of civilization from first principles — because he could see the future clearly enough to drag everyone toward it, one experiment at a time."},
       {name:"Hange Zoë",series:"Attack on Titan",desc:"Relentless curiosity that refused the limits everyone else accepted. The kind of mind that builds the thing the world insisted couldn't exist."}
     ],
-    nl:"Kaminari is for people building what isn't there yet. Every Wednesday — the dreamers and builders of anime, and the work behind the vision."
+    nl:"Anime Mindset is for people building what isn't there yet. Every Wednesday — the dreamers and builders of anime, and the work behind the vision."
   },
   { /* 8 */
     emoji:"✨",name:"The Believer",root:"Innocent",
@@ -565,7 +557,7 @@ const A=[
       {name:"Monkey D. Luffy",series:"One Piece",desc:"Unshakeable faith in his crew and his dream. He doesn't out-think the world — he out-believes it, and somehow that's enough to bend it."},
       {name:"Tanjiro Kamado",series:"Demon Slayer",desc:"Kindness and belief that never broke, no matter how dark it got. Proof that hope, backed by relentless effort, is its own kind of unstoppable."}
     ],
-    nl:"Kaminari is for people who still believe the dream is worth it. Every Wednesday — the characters who kept the faith and made it real."
+    nl:"Anime Mindset is for people who still believe the dream is worth it. Every Wednesday — the characters who kept the faith and made it real."
   },
   { /* 9 */
     emoji:"🌱",name:"The Underdog",root:"Everyman",
@@ -579,7 +571,7 @@ const A=[
       {name:"Krillin",series:"Dragon Ball Z",desc:"Human in a world of gods and monsters — and he never stopped showing up. Proof that 'ordinary' is a starting line, not a ceiling."},
       {name:"Yuji Itadori",series:"Jujutsu Kaisen",desc:"An ordinary kid handed an impossible weight, who carried it anyway with heart and grit. The everyman who refuses to break."}
     ],
-    nl:"Kaminari is for the ones who started from behind. Every Wednesday — the underdogs of anime, and exactly how they closed the gap."
+    nl:"Anime Mindset is for the ones who started from behind. Every Wednesday — the underdogs of anime, and exactly how they closed the gap."
   },
   { /* 10 */
     emoji:"❤️‍🔥",name:"The Devoted",root:"Lover",
@@ -593,7 +585,7 @@ const A=[
       {name:"Asta",series:"Black Clover",desc:"Pure, screaming devotion to his dream and his people. No magic, no talent — just a heart so loud it refuses to be told no."},
       {name:"Natsu Dragneel",series:"Fairy Tail",desc:"Family is the whole fight. Every ounce of his power comes from who he's protecting — devotion turned into raw, unstoppable force."}
     ],
-    nl:"Kaminari is for people who go all-in on what they love. Every Wednesday — the characters who turned devotion into their greatest strength."
+    nl:"Anime Mindset is for people who go all-in on what they love. Every Wednesday — the characters who turned devotion into their greatest strength."
   },
   { /* 11 */
     emoji:"🎭",name:"The Free Spirit",root:"Jester",
@@ -607,7 +599,7 @@ const A=[
       {name:"Gintoki Sakata",series:"Gintama",desc:"Carries real weight behind every joke and never lets it harden him. Proof that humor can be a discipline, not just a dodge."},
       {name:"Bon Clay",series:"One Piece",desc:"Joy, loyalty, and theatrics turned into raw strength. The one who lightens the room and then lays down everything for the people in it."}
     ],
-    nl:"Kaminari is for people who keep the joy in the grind. Every Wednesday — the characters who proved lightness is its own kind of power."
+    nl:"Anime Mindset is for people who keep the joy in the grind. Every Wednesday — the characters who proved lightness is its own kind of power."
   }
 ];
 
@@ -700,12 +692,6 @@ function buildResult(){
       <p class="char-series">${c.series}</p>
       <p class="char-desc">${c.desc}</p>
     </div>`).join('');
-  const featHTML=DISCORD_FEATURES.map(f=>`
-    <div class="feat-card">
-      <span class="feat-icon">${f.icon}</span>
-      <p class="feat-title">${f.title}</p>
-      <p class="feat-desc">${f.desc}</p>
-    </div>`).join('');
   document.getElementById('result-out').innerHTML=`
     <div class="result-hero">
       <span class="result-emoji">${r.emoji}</span>
@@ -730,21 +716,7 @@ function buildResult(){
       <div class="nl-box">
         <p class="nl-head">⚡ Your Wednesday newsletter</p>
         <p class="nl-copy">${r.nl}</p>
-        <iframe class="substack-frame" src="${SUBSTACK_EMBED}" width="100%" height="150" style="border:none" frameborder="0" scrolling="no" title="Subscribe to Kaminari"></iframe>
-      </div>
-      <div class="discord-box">
-        <div class="discord-head">
-          <p>⚡ Your accountability crew</p>
-          <small>Kaminari Discord. Waitlist open now.</small>
-        </div>
-        <div class="discord-body">
-          <p class="discord-pitch">Momentum is easier when you're not doing it alone. The Kaminari Discord is the room where people chasing the same thing keep each other honest. Here's what's inside.</p>
-          <div class="discord-features">${featHTML}</div>
-          <div class="discord-check">
-            <input type="checkbox" id="dc-r"/>
-            <label for="dc-r">Yes, add me to the Kaminari Discord waitlist.</label>
-          </div>
-        </div>
+        <iframe class="substack-frame" src="${SUBSTACK_EMBED}" width="100%" height="150" style="border:none" frameborder="0" scrolling="no" title="Subscribe to the Anime Mindset newsletter"></iframe>
       </div>
       <div class="share-box">
         <p class="s-lbl">Show the world your archetype</p>
@@ -757,8 +729,6 @@ function buildResult(){
       <p class="endgame-note">All 9 archetypes grow toward the same center, <strong>🧘 the Balanced Master</strong>. Beat your weakness enough times and that's who's left standing.</p>
       <button class="btn-ghost" onclick="restart()">Take the quiz again</button>
     </div>`;
-  var dcr=document.getElementById('dc-r');
-  if(dcr)dcr.addEventListener('change',function(){if(dcr.checked)supaInsert(Object.assign({},LEAD,{stage:'discord',archetype:r.name,discord_opt_in:true}));});
   (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(function(){drawCard(r);});
   show('s-result');
 }
