@@ -31,12 +31,15 @@ export const postCard = p => `
 /* ---------- HOME ---------- */
 // An anime discovery front page: search first, a featured guide, then shelves of the site's own guides.
 // Everything shown comes from Kaminari's published guides; nothing here is a live catalogue or chart.
-// filler guide order: by GA4 landing sessions, Aug 20 to Nov 17, 2026 (not shown on the page)
-const MOST_READ_FILLER = ['black-clover-filler-list', 'naruto-shippuden-filler-list', 'naruto-filler-list', 'bleach-filler-list', 'my-hero-academia-filler-list', 'fairy-tail-filler-list', 'boruto-filler-list', 'gintama-filler-list', 'jojo-filler-list', 'one-piece-filler-list'];
-const WATCH_ORDER_PICKS = ['that-time-i-got-reincarnated-as-a-slime-watch-order', 'one-piece-watch-order', 'attack-on-titan-watch-order', 'demon-slayer-watch-order', 'jojo-watch-order', 'bleach-watch-order', 'fate-watch-order', 'monogatari-watch-order', 'gundam-watch-order', 'sword-art-online-watch-order'];
+// filler guide order: set by the owner, December 2026
+const MOST_READ_FILLER = ['naruto-shippuden-filler-list', 'blue-exorcist-filler-list', 'black-clover-filler-list', 'naruto-filler-list', 'boruto-filler-list', 'jojo-filler-list', 'fairy-tail-filler-list', 'tokyo-ghoul-filler-list', 'bleach-filler-list', 'gintama-filler-list', 'one-piece-filler-list', 'my-hero-academia-filler-list'];
+const WATCH_ORDER_PICKS = ['baki-watch-order', 'mob-psycho-100-watch-order', 'that-time-i-got-reincarnated-as-a-slime-watch-order', 're-zero-watch-order', 'code-geass-watch-order', 'one-piece-watch-order', 'attack-on-titan-watch-order', 'demon-slayer-watch-order', 'jojo-watch-order', 'bleach-watch-order', 'fate-watch-order', 'monogatari-watch-order', 'gundam-watch-order', 'sword-art-online-watch-order'];
+const QUOTE_PICKS = [['anime-love-quotes', 'Anime Love Quotes'], ['sad-anime-quotes', 'Sad Anime Quotes']];
 const NEXT_WATCH_PICKS = ['anime-like-chainsaw-man', 'anime-like-jujutsu-kaisen', 'anime-like-solo-leveling', 'anime-like-frieren', 'anime-like-demon-slayer', 'anime-like-attack-on-titan', 'anime-like-one-punch-man', 'anime-like-death-note'];
 // "Black Clover Filler List: Which Episodes to Skip" -> "Black Clover"
-const seriesName = p => p.title.split(/:| Filler| Watch Order| Quotes/)[0].replace(/^Top \d+\s+/i, '').trim();
+// names with a colon in them, which the split below would cut short
+const SERIES_NAMES = { 're-zero-watch-order': 'Re:Zero' };
+const seriesName = p => SERIES_NAMES[p.slug] || p.title.split(/:| Filler| Watch Order| Quotes/)[0].replace(/^Top \d+\s+/i, '').trim();
 // "anime-like-jujutsu-kaisen" -> "If you liked Jujutsu Kaisen" (the article titles are long headlines)
 const LIKE_NAMES = { 'death-note': 'Death Note', 'one-punch-man': 'One Punch Man', 'attack-on-titan': 'Attack on Titan' };
 const likeName = p => { const k = p.slug.replace(/^(top-)?anime-like-/, ''); return 'If you liked ' + (LIKE_NAMES[k] || k.split('-').map(w => w[0].toUpperCase() + w.slice(1)).join(' ')); };
@@ -118,6 +121,15 @@ ${shelf('filler', 'Filler lists', 'Filler guides', '', kindPath('filler-list'), 
 ${shelf('watch-order', 'Watch orders', 'Start a series in the right order', 'Seasons, movies, OVAs and spin-offs, in sequence.', kindPath('watch-order'), pick(WATCH_ORDER_PICKS).map(p => titleCard(p)).join(''))}
 
 ${shelf('next', 'What to watch next', 'Finished a show? Find your next one', 'Lists built around the show you just loved.', kindPath('anime-like'), pick(NEXT_WATCH_PICKS).map(p => titleCard(p)).join(''), true)}
+
+<section class="shelf-sec" id="quotes">
+  <div class="wrap">
+    <div class="shelf-head"><div><span class="eyebrow">Quotes</span><h2>Anime quotes</h2></div></div>
+    <nav class="home-quick" aria-label="Anime quotes">
+      ${QUOTE_PICKS.filter(([s]) => bySlug[s]).map(([s, label]) => `<a class="chip" href="/blog/${s}">${label}</a>`).join('\n      ')}
+    </nav>
+  </div>
+</section>
 
 <section class="shelf-sec" id="browse">
   <div class="wrap">
