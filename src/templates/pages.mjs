@@ -12,7 +12,7 @@ const blogTools = (posts, active) => `
     <div class="blog-tools">
       <nav class="chips" aria-label="Blog categories">
         <a class="chip${active ? '' : ' active'}" href="/blog"${active ? '' : ' aria-current="page"'}>All (${posts.length})</a>
-        ${kinds.map(k => `<a class="chip${k.id === active ? ' active' : ''}" href="${kindPath(k.id)}"${k.id === active ? ' aria-current="page"' : ''}>${k.label}</a>`).join('\n        ')}
+        ${kinds.filter(k => !k.noPage).map(k => `<a class="chip${k.id === active ? ' active' : ''}" href="${kindPath(k.id)}"${k.id === active ? ' aria-current="page"' : ''}>${k.label}</a>`).join('\n        ')}
       </nav>
       <input class="search" type="search" placeholder="${active ? 'Search ' + esc(kindLabel(active).replace('…', '')).toLowerCase() + '…' : 'Search posts…'}" aria-label="Search posts">
     </div>`;
@@ -98,7 +98,7 @@ export const home = (posts, guides = {}) => {
       </form>
       <p class="home-search-note">Searches ${posts.length} Kaminari guides and articles. Kaminari doesn't stream anime or host manga.</p>
       <nav class="home-quick" aria-label="Guide types">
-        ${kinds.map(k => `<a class="chip" href="${kindPath(k.id)}">${esc(k.label)} <span>${count(k.id)}</span></a>`).join('\n        ')}
+        ${kinds.filter(k => !k.noPage).map(k => `<a class="chip" href="${kindPath(k.id)}">${esc(k.label)} <span>${count(k.id)}</span></a>`).join('\n        ')}
       </nav>
     </div>
     ${featured ? `<a class="feature-card" href="/blog/${featured.slug}">
@@ -578,7 +578,7 @@ export const blogPost = (p, related) => {
 <article>
   <header class="post-head">
     <div class="wrap">
-      <div class="crumb"><a href="/blog">Blog</a><span>/</span><a href="${kindPath(p.kind)}">${kindLabel(p.kind)}</a></div>
+      <div class="crumb"><a href="/blog">Blog</a><span>/</span>${kinds.find(k => k.id === p.kind).noPage ? `<span>${kindLabel(p.kind)}</span>` : `<a href="${kindPath(p.kind)}">${kindLabel(p.kind)}</a>`}</div>
       <h1>${esc(p.title)}</h1>
       <p class="summary">${esc(p.summary)}</p>
       <div class="byline">

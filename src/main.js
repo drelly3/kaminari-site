@@ -70,7 +70,7 @@ if (quoteEl) {
 
 // Old category links (/blog?type=watch-order) go to the category's own page
 const oldType = location.pathname === '/blog' && new URLSearchParams(location.search).get('type');
-const typePage = { 'watch-order': 'watch-orders', 'filler-list': 'filler-lists', quotes: 'quotes', 'anime-like': 'anime-like', characters: 'characters', lessons: 'lessons' }[oldType];
+const typePage = { 'watch-order': 'watch-orders', 'filler-list': 'filler-lists', quotes: 'quotes', 'anime-like': 'anime-like', characters: 'characters' }[oldType];
 if (typePage) location.replace('/blog/' + typePage);
 
 // Blog index and category pages: search

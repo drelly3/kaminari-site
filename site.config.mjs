@@ -132,7 +132,8 @@ export const kinds = [
     metaTitle: 'Anime Character Lists: The Best of Every Type | Kaminari',
     description: 'Anime character lists: the best villains, geniuses, heroes and more, with who they are, what makes them stand out, and where to watch.',
     intro: 'From geniuses and villains to quiet heroes, these lists round up standout anime characters by type, with who each one is, what makes them memorable, and which show to watch to meet them.' },
-  { id: 'lessons', label: 'Lessons', test: () => true, page: 'lessons',
+  // catch-all for the remaining posts. No page of its own since December 2026 (/blog/lessons redirects to /browse)
+  { id: 'lessons', label: 'Lessons', test: () => true, page: 'lessons', noPage: true,
     h1: 'Anime Life Lessons',
     metaTitle: 'Anime Life Lessons: Mindset and Growth From Anime | Kaminari',
     description: 'Life lessons from anime: discipline, mindset and growth from the characters and stories you love, turned into habits you can use.',
