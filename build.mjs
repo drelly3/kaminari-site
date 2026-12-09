@@ -101,7 +101,7 @@ write('/browse', {
   body: pages.browse(),
 });
 // a page for each kind of post: watch orders, filler lists, quotes and the rest
-for (const k of kinds) {
+for (const k of kinds.filter(k => !k.noPage)) {
   const list = posts.filter(p => p.kind === k.id);
   const url = abs(`/blog/${k.page}`);
   write(`/blog/${k.page}`, {
@@ -172,6 +172,9 @@ fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSite
 // ---------- Cloudflare Pages settings (the Vercel equivalents live in vercel.json) ----------
 fs.writeFileSync(path.join(DIST, '_redirects'), '/arc-tracker /arc-tracker/app 302\n' +
   '/community /newsletter 301\n/habits /anime-mindset 301\n/coaching /anime-mindset 301\n' +
+  // removed December 2026: the Lessons page and its five posts
+  ['/blog/lessons', '/blog/the-weight-of-the-avatar', '/blog/take-the-jump', '/blog/stop-being-hollow-and-find-the-courage-to-feel',
+    '/blog/video-preview-a-story-on-willpower', '/blog/think-like-shikamaru'].map(r => `${r} /browse 301\n`).join('') +
   (ads.enabled ? `/ads.txt ${ads.adsTxt} 301\n` : '')); // ads.txt lives with Mediavine (site.config.mjs → ads)
 fs.writeFileSync(path.join(DIST, '_headers'), '/media/*\n  Cache-Control: public, max-age=31536000, immutable\n');
 // only the licence check runs as server code; every other address is a plain file
