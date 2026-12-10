@@ -25,10 +25,11 @@ description, a canonical URL (except coaching), Open Graph/Twitter tags and the 
 
 ## Homepage
 
-Sections, in order: a full-bleed hero over `assets/art/hero-rooftop.webp` with one main action (Find Your Archetype);
+Sections, in order: a full-bleed hero over `assets/art/hero-rooftop.webp` with one main action (Join the Discord, with
+Find Your Archetype as the second button and an "app is coming soon" line; on phones these sit right under the headline);
 How it works (three numbered steps that reuse the "mirror / weakness / systems" cards); What is the Anime Mindset
 (statement plus the rotating quotes from `main.js`); the 9 archetypes as cards (swipeable on phones) leading to the
-quiz; the Arc Tracker (features, Get Notified, Sign in, rank ladder); a coaching teaser linking to `coaching.html`; and
+quiz; the Arc Tracker (features, Join the Discord, Get Notified, Sign in, rank ladder); a coaching teaser linking to `coaching.html`; and
 a newsletter close over `assets/art/storm-city.webp`. Styles are in `assets/home.css`, loaded only by `index.html`.
 
 The two artworks are the owner's ChatGPT-generated cityscapes, recoloured to the brand cyan: the rooftop scene had its
@@ -46,8 +47,13 @@ Explore list on the home and newsletter pages:
 | Newsletter | `newsletter.html` |
 
 The footer Explore list has the three tabs plus About; About and Privacy Policy are this site's own copies. Footer Contact is Contact@joinkaminari.com. Links that belong
-only to joinkaminari.com were removed: Blog, Learn to Draw Anime, Discord (and its disabled waitlist form), Advertise
-and RSS, plus a self-link to "Anime Mindset".
+only to joinkaminari.com were removed: Blog, Learn to Draw Anime, the old Kaminari Discord (and its disabled waitlist
+form), Advertise and RSS, plus a self-link to "Anime Mindset".
+
+Discord (added December 9, 2026): the Anime Mindset Discord invite, https://discord.gg/u7AMAXtqX, is a fourth link in
+the header after Newsletter and a pill in the footer socials on home, about, newsletter, privacy and support, and the
+main button in the home hero and Arc Tracker section. It opens in a new tab. To change the invite, replace that address
+in those five pages and rebuild the Worker.
 
 ## The quiz and the Arc Tracker
 
