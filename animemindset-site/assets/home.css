@@ -37,6 +37,7 @@ body.home nav.site-nav{
 .am-actions.center{ justify-content: center; }
 .am-note{ font-size: 13px; color: var(--muted); }
 .am-note a{ color: var(--accent); }
+.am-hero .am-note{ flex-basis: 100%; font-size: 14px; color: var(--body); }
 .btn.btn-lg{ padding: 17px 30px; font-size: 16px; }
 .btn-primary.btn-glow{ box-shadow: 0 10px 40px -8px rgba(0,192,249,0.65); }
 .btn-ghost{ border: 1.5px solid var(--line-strong); color: var(--ink); background: rgba(11,11,15,0.35); backdrop-filter: blur(8px); }
@@ -85,6 +86,10 @@ body.home nav.site-nav{
   .am-hero-art{ bottom: auto; height: 470px; }
   .am-hero-art img{ object-position: 76% 30%; }
   .am-hero .am-chip{ background: rgba(11,11,15,0.82); }
+  /* phones: the Discord button and its line sit right under the headline, above the fold */
+  .am-hero .lede{ order: 1; }
+  .am-hero .am-faces{ order: 2; }
+  .am-hero .am-actions .btn-ghost{ order: 1; }
   .am-hero::before{
     background: linear-gradient(180deg, rgba(11,11,15,0.25) 0%, rgba(11,11,15,0) 22%, rgba(11,11,15,0.55) 38%, rgba(11,11,15,0.92) 52%, var(--bg) 62%);
   }
